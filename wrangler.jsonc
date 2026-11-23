@@ -12,9 +12,8 @@
   "observability": {
     "enabled": true,
     "head_sampling_rate": 1
-  }
-  // 部署到自定义域名时取消注释并替换:
-  // "routes": [
-  //   { "pattern": "sheep.game.foxtang.com", "custom_domain": true }
-  // ]
+  },
+  "routes": [
+    { "pattern": "sheep.game.foxtang.com", "custom_domain": true }
+  ]
 }
