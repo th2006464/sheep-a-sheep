@@ -13,6 +13,7 @@
     "enabled": true,
     "head_sampling_rate": 1
   },
+  "workers_dev": true,
   "routes": [
     { "pattern": "sheep.game.foxtang.com", "custom_domain": true }
   ]
